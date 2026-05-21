@@ -1,0 +1,5 @@
+version: 0.6.0
+dependencies:
+  brookesia_core:
+    public: true
+  espressif/bq27220: ^0.1.1
